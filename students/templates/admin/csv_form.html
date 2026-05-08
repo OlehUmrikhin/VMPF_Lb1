@@ -1,0 +1,10 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+<h2>Імпорт студентів з CSV-файлу</h2>
+<form action="." method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    <input type="file" name="csv_file" required="True" accept=".csv">
+    <button type="submit" style="padding: 10px 20px; background: #0011ff; color: white; border: none; cursor: pointer;">Завантажити файл</button>
+</form>
+{% endblock %}
